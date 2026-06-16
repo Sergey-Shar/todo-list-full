@@ -36,18 +36,30 @@ The server listens on port `3000` inside the Docker network. It is not published
 
 ## Local Development
 
+Use Node.js `20.19.0` or newer.
+
+Install dependencies from the repository root:
+
+```bash
+npm install
+```
+
 Start the API:
 
 ```bash
-cd server
-npm run dev
+npm run dev:server
 ```
 
 Start the client in another terminal:
 
 ```bash
-cd client
-npm run dev
+npm run dev:client
+```
+
+Build both applications:
+
+```bash
+npm run build
 ```
 
 In development, Vite proxies `/api/*` requests to the local server on port `3000`.
